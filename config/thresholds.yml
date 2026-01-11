@@ -1,0 +1,10 @@
+# Thresholds for automated insight detection
+
+thresholds:
+  conversion_rate:
+    warning: 0.10
+    critical: 0.05
+
+  cac:
+    warning: 300
+    critical: 500

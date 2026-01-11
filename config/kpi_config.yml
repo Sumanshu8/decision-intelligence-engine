@@ -1,0 +1,11 @@
+# KPI configuration file
+# This file defines which KPIs are computed and how
+
+kpis:
+  - name: lead_to_conversion_rate
+    description: Percentage of leads converted to customers
+    enabled: true
+
+  - name: customer_acquisition_cost
+    description: Cost incurred to acquire a customer
+    enabled: true
